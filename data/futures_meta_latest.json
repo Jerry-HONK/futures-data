@@ -1,6 +1,6 @@
 {
-  "export_date": "20261130",
-  "symbols_ok": 52,
+  "export_date": "20261201",
+  "symbols_ok": 53,
   "symbols_skipped": [],
   "meta": {
     "rb": {
@@ -10,8 +10,8 @@
       "mgn": 0.1,
       "active_code": "RB0",
       "active_month": "05",
-      "active_oi": 1259870,
-      "next_oi": 11097,
+      "active_oi": 1324304,
+      "next_oi": 11625,
       "rollover_status": "🟢 稳定（0.9%）",
       "rollover_progress": 0.9,
       "block_new_entry": false,
@@ -21,7 +21,10 @@
       "whitelist": false,
       "near_code": "RB2705",
       "far_code": "rb2710",
-      "rows": 4292
+      "rows": 4293,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "hc": {
       "name": "热轧卷板",
@@ -30,10 +33,10 @@
       "mgn": 0.1,
       "active_code": "HC0",
       "active_month": "C0",
-      "active_oi": 871471,
-      "next_oi": 1000214,
-      "rollover_status": "🔄 已换月（次月OI≥50%，仅预警）",
-      "rollover_progress": 53.4,
+      "active_oi": 736311,
+      "next_oi": 1058877,
+      "rollover_status": "🔄 已换月（次月OI≥45%，仅预警）",
+      "rollover_progress": 59.0,
       "block_new_entry": false,
       "symbol_type": "白名单主连[热卷(SHFE活跃月1/5/10，换月价差小，用主连)]",
       "data_source": "continuous_contract",
@@ -41,7 +44,10 @@
       "whitelist": true,
       "near_code": "HC2701",
       "far_code": "HC2705",
-      "rows": 3090
+      "rows": 3091,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "i": {
       "name": "铁矿石",
@@ -49,11 +55,11 @@
       "mult": 100,
       "mgn": 0.09,
       "active_code": "i0",
-      "active_month": "01",
-      "active_oi": 376383,
-      "next_oi": 357903,
-      "rollover_status": "⚠️ 换月预备（48.7%，仅预警）",
-      "rollover_progress": 48.7,
+      "active_month": "05",
+      "active_oi": 372069,
+      "next_oi": 372069,
+      "rollover_status": "🔄 已换月（次月OI≥45%，仅预警）",
+      "rollover_progress": 50.8,
       "block_new_entry": false,
       "symbol_type": "🔗主连(地形/趋势)+单合约(跨期)",
       "data_source": "continuous_contract(export-override)",
@@ -61,7 +67,10 @@
       "whitelist": false,
       "near_code": "I2701",
       "far_code": "i2705",
-      "rows": 3189
+      "rows": 3190,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "j": {
       "name": "焦炭",
@@ -70,10 +79,10 @@
       "mgn": 0.1,
       "active_code": "j0",
       "active_month": "01",
-      "active_oi": 50992,
-      "next_oi": 11320,
-      "rollover_status": "🟢 稳定（18.2%）",
-      "rollover_progress": 18.2,
+      "active_oi": 50714,
+      "next_oi": 12150,
+      "rollover_status": "🟢 稳定（19.3%）",
+      "rollover_progress": 19.3,
       "block_new_entry": false,
       "symbol_type": "🔗主连(地形/趋势)+单合约(跨期)",
       "data_source": "continuous_contract(export-override)",
@@ -81,7 +90,10 @@
       "whitelist": false,
       "near_code": "J2701",
       "far_code": "j2705",
-      "rows": 3793
+      "rows": 3794,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "jm": {
       "name": "焦煤",
@@ -90,10 +102,10 @@
       "mgn": 0.1,
       "active_code": "jm0",
       "active_month": "01",
-      "active_oi": 411591,
-      "next_oi": 176247,
-      "rollover_status": "🟢 稳定（30.0%）",
-      "rollover_progress": 30.0,
+      "active_oi": 424834,
+      "next_oi": 197917,
+      "rollover_status": "⚠️ 换月预备（31.8%，仅预警）",
+      "rollover_progress": 31.8,
       "block_new_entry": false,
       "symbol_type": "🔗主连(地形/趋势)+单合约(跨期)",
       "data_source": "continuous_contract(export-override)",
@@ -101,7 +113,10 @@
       "whitelist": false,
       "near_code": "JM2701",
       "far_code": "jm2705",
-      "rows": 3321
+      "rows": 3322,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "sf": {
       "name": "硅铁",
@@ -121,7 +136,33 @@
       "whitelist": true,
       "near_code": "SF0",
       "far_code": "sf0",
-      "rows": 2959
+      "rows": 2960,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
+    },
+    "sm": {
+      "name": "锰硅",
+      "sector": "铁合金",
+      "mult": 5,
+      "mgn": 0.08,
+      "active_code": "SM0",
+      "active_month": "M0",
+      "active_oi": 0,
+      "next_oi": 0,
+      "rollover_status": "🟢 稳定（数据不足）",
+      "rollover_progress": 0.0,
+      "block_new_entry": false,
+      "symbol_type": "白名单主连[锰硅(CZCE逐月换月，强制主连)]",
+      "data_source": "continuous_contract",
+      "month_delta": 1,
+      "whitelist": true,
+      "near_code": "SM0",
+      "far_code": "sm0",
+      "rows": 2943,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ss": {
       "name": "不锈钢",
@@ -141,7 +182,10 @@
       "whitelist": true,
       "near_code": "SS0",
       "far_code": "SS9999",
-      "rows": 1739
+      "rows": 1740,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "eg": {
       "name": "乙二醇",
@@ -150,10 +194,10 @@
       "mgn": 0.08,
       "active_code": "eg0",
       "active_month": "g0",
-      "active_oi": 421539,
-      "next_oi": 186541,
-      "rollover_status": "⚠️ 换月预备（30.7%，仅预警）",
-      "rollover_progress": 30.7,
+      "active_oi": 425288,
+      "next_oi": 204341,
+      "rollover_status": "⚠️ 换月预备（32.5%，仅预警）",
+      "rollover_progress": 32.5,
       "block_new_entry": false,
       "symbol_type": "白名单主连[乙二醇(DCE活跃月1/5/9，换月价差小，用主连)]",
       "data_source": "continuous_contract",
@@ -161,7 +205,10 @@
       "whitelist": true,
       "near_code": "EG2701",
       "far_code": "EG2702",
-      "rows": 1932
+      "rows": 1933,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "pp": {
       "name": "聚丙烯",
@@ -170,10 +217,10 @@
       "mgn": 0.08,
       "active_code": "pp0",
       "active_month": "01",
-      "active_oi": 457629,
-      "next_oi": 210497,
-      "rollover_status": "⚠️ 换月预备（31.5%，仅预警）",
-      "rollover_progress": 31.5,
+      "active_oi": 441017,
+      "next_oi": 217035,
+      "rollover_status": "⚠️ 换月预备（33.0%，仅预警）",
+      "rollover_progress": 33.0,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -181,7 +228,10 @@
       "whitelist": false,
       "near_code": "PP2701",
       "far_code": "pp2705",
-      "rows": 3100
+      "rows": 3101,
+      "price_code": "PP2701",
+      "price_date": "2026-12-01",
+      "price_oi": 441017.0
     },
     "l": {
       "name": "聚乙烯",
@@ -190,10 +240,10 @@
       "mgn": 0.08,
       "active_code": "l0",
       "active_month": "01",
-      "active_oi": 338168,
-      "next_oi": 0,
-      "rollover_status": "🟢 稳定（0.0%）",
-      "rollover_progress": 0.0,
+      "active_oi": 353126,
+      "next_oi": 159386,
+      "rollover_status": "⚠️ 换月预备（31.1%，仅预警）",
+      "rollover_progress": 31.1,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -201,7 +251,10 @@
       "whitelist": false,
       "near_code": "L2701",
       "far_code": "l2705",
-      "rows": 4703
+      "rows": 4704,
+      "price_code": "L2701",
+      "price_date": "2026-12-01",
+      "price_oi": 353126.0
     },
     "pg": {
       "name": "液化气",
@@ -221,7 +274,10 @@
       "whitelist": true,
       "near_code": "pg0",
       "far_code": "PG0",
-      "rows": 1618
+      "rows": 1619,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ta": {
       "name": "PTA",
@@ -230,10 +286,10 @@
       "mgn": 0.08,
       "active_code": "TA0",
       "active_month": "A0",
-      "active_oi": 907824,
-      "next_oi": 415660,
-      "rollover_status": "⚠️ 换月预备（31.4%，仅预警）",
-      "rollover_progress": 31.4,
+      "active_oi": 894468,
+      "next_oi": 512284,
+      "rollover_status": "⚠️ 换月预备（36.4%，仅预警）",
+      "rollover_progress": 36.4,
       "block_new_entry": false,
       "symbol_type": "白名单主连[PTA(CZCE活跃月1/5/9，换月价差小，用主连)]",
       "data_source": "continuous_contract",
@@ -241,7 +297,10 @@
       "whitelist": true,
       "near_code": "TA2701",
       "far_code": "TA2703",
-      "rows": 4846
+      "rows": 4847,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ma": {
       "name": "甲醇",
@@ -250,10 +309,10 @@
       "mgn": 0.08,
       "active_code": "MA0",
       "active_month": "01",
-      "active_oi": 840347,
-      "next_oi": 338074,
-      "rollover_status": "🟢 稳定（28.7%）",
-      "rollover_progress": 28.7,
+      "active_oi": 856605,
+      "next_oi": 350470,
+      "rollover_status": "🟢 稳定（29.0%）",
+      "rollover_progress": 29.0,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -261,7 +320,10 @@
       "whitelist": false,
       "near_code": "MA2701",
       "far_code": "MA2705",
-      "rows": 2892
+      "rows": 2893,
+      "price_code": "MA2701",
+      "price_date": "2026-12-01",
+      "price_oi": 856605.0
     },
     "v": {
       "name": "PVC",
@@ -270,10 +332,10 @@
       "mgn": 0.08,
       "active_code": "v0",
       "active_month": "01",
-      "active_oi": 755033,
-      "next_oi": 334613,
-      "rollover_status": "⚠️ 换月预备（30.7%，仅预警）",
-      "rollover_progress": 30.7,
+      "active_oi": 761812,
+      "next_oi": 351182,
+      "rollover_status": "⚠️ 换月预备（31.6%，仅预警）",
+      "rollover_progress": 31.6,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -281,7 +343,10 @@
       "whitelist": false,
       "near_code": "V2701",
       "far_code": "v2705",
-      "rows": 4249
+      "rows": 4250,
+      "price_code": "V2701",
+      "price_date": "2026-12-01",
+      "price_oi": 761812.0
     },
     "eb": {
       "name": "苯乙烯",
@@ -301,7 +366,10 @@
       "whitelist": true,
       "near_code": "eb0",
       "far_code": "EB0",
-      "rows": 1738
+      "rows": 1739,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "fg": {
       "name": "玻璃",
@@ -310,10 +378,10 @@
       "mgn": 0.08,
       "active_code": "FG0",
       "active_month": "01",
-      "active_oi": 918941,
-      "next_oi": 293951,
-      "rollover_status": "🟢 稳定（24.2%）",
-      "rollover_progress": 24.2,
+      "active_oi": 882635,
+      "next_oi": 303629,
+      "rollover_status": "🟢 稳定（25.6%）",
+      "rollover_progress": 25.6,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -321,7 +389,10 @@
       "whitelist": false,
       "near_code": "FG2701",
       "far_code": "FG2705",
-      "rows": 3388
+      "rows": 3389,
+      "price_code": "FG2701",
+      "price_date": "2026-12-01",
+      "price_oi": 882635.0
     },
     "sa": {
       "name": "纯碱",
@@ -330,10 +401,10 @@
       "mgn": 0.08,
       "active_code": "SA0",
       "active_month": "01",
-      "active_oi": 975970,
-      "next_oi": 363279,
-      "rollover_status": "🟢 稳定（27.1%）",
-      "rollover_progress": 27.1,
+      "active_oi": 912133,
+      "next_oi": 390096,
+      "rollover_status": "🟢 稳定（30.0%）",
+      "rollover_progress": 30.0,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -341,7 +412,10 @@
       "whitelist": false,
       "near_code": "SA2701",
       "far_code": "SA2705",
-      "rows": 1692
+      "rows": 1693,
+      "price_code": "SA2701",
+      "price_date": "2026-12-01",
+      "price_oi": 912133.0
     },
     "a": {
       "name": "豆一",
@@ -361,7 +435,10 @@
       "whitelist": true,
       "near_code": "a0",
       "far_code": "A0",
-      "rows": 5328
+      "rows": 5329,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "m": {
       "name": "豆粕",
@@ -370,10 +447,10 @@
       "mgn": 0.08,
       "active_code": "m0",
       "active_month": "01",
-      "active_oi": 1648033,
-      "next_oi": 1207975,
-      "rollover_status": "⚠️ 换月预备（42.3%，仅预警）",
-      "rollover_progress": 42.3,
+      "active_oi": 1615867,
+      "next_oi": 1223191,
+      "rollover_status": "⚠️ 换月预备（43.1%，仅预警）",
+      "rollover_progress": 43.1,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -381,7 +458,10 @@
       "whitelist": false,
       "near_code": "M2701",
       "far_code": "m2705",
-      "rows": 5331
+      "rows": 5332,
+      "price_code": "M2701",
+      "price_date": "2026-12-01",
+      "price_oi": 1615867.0
     },
     "y": {
       "name": "豆油",
@@ -390,10 +470,10 @@
       "mgn": 0.08,
       "active_code": "y0",
       "active_month": "05",
-      "active_oi": 412739,
-      "next_oi": 59453,
-      "rollover_status": "🟢 稳定（12.6%）",
-      "rollover_progress": 12.6,
+      "active_oi": 420850,
+      "next_oi": 56740,
+      "rollover_status": "🟢 稳定（11.9%）",
+      "rollover_progress": 11.9,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -401,7 +481,10 @@
       "whitelist": false,
       "near_code": "Y2705",
       "far_code": "y2709",
-      "rows": 5074
+      "rows": 5075,
+      "price_code": "Y2705",
+      "price_date": "2026-12-01",
+      "price_oi": 420850.0
     },
     "c": {
       "name": "玉米",
@@ -421,7 +504,10 @@
       "whitelist": true,
       "near_code": "c0",
       "far_code": "C0",
-      "rows": 5325
+      "rows": 5326,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "cs": {
       "name": "玉米淀粉",
@@ -441,7 +527,10 @@
       "whitelist": true,
       "near_code": "cs0",
       "far_code": "CS0",
-      "rows": 2899
+      "rows": 2900,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "p": {
       "name": "棕榈油",
@@ -450,10 +539,10 @@
       "mgn": 0.08,
       "active_code": "p0",
       "active_month": "05",
-      "active_oi": 438813,
-      "next_oi": 89648,
-      "rollover_status": "🟢 稳定（17.0%）",
-      "rollover_progress": 17.0,
+      "active_oi": 460720,
+      "next_oi": 87920,
+      "rollover_status": "🟢 稳定（16.0%）",
+      "rollover_progress": 16.0,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -461,7 +550,10 @@
       "whitelist": false,
       "near_code": "P2705",
       "far_code": "p2709",
-      "rows": 4642
+      "rows": 4643,
+      "price_code": "P2705",
+      "price_date": "2026-12-01",
+      "price_oi": 460720.0
     },
     "sr": {
       "name": "白糖",
@@ -470,10 +562,10 @@
       "mgn": 0.07,
       "active_code": "SR0",
       "active_month": "01",
-      "active_oi": 460664,
-      "next_oi": 283085,
-      "rollover_status": "⚠️ 换月预备（38.1%，仅预警）",
-      "rollover_progress": 38.1,
+      "active_oi": 430181,
+      "next_oi": 277124,
+      "rollover_status": "⚠️ 换月预备（39.2%，仅预警）",
+      "rollover_progress": 39.2,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -481,7 +573,10 @@
       "whitelist": false,
       "near_code": "SR2701",
       "far_code": "SR2705",
-      "rows": 5072
+      "rows": 5073,
+      "price_code": "SR2701",
+      "price_date": "2026-12-01",
+      "price_oi": 430181.0
     },
     "cf": {
       "name": "棉花",
@@ -490,10 +585,10 @@
       "mgn": 0.07,
       "active_code": "CF0",
       "active_month": "01",
-      "active_oi": 571431,
-      "next_oi": 361509,
-      "rollover_status": "⚠️ 换月预备（38.7%，仅预警）",
-      "rollover_progress": 38.7,
+      "active_oi": 567552,
+      "next_oi": 376767,
+      "rollover_status": "⚠️ 换月预备（39.9%，仅预警）",
+      "rollover_progress": 39.9,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -501,7 +596,10 @@
       "whitelist": false,
       "near_code": "CF2701",
       "far_code": "cf2705",
-      "rows": 5329
+      "rows": 5330,
+      "price_code": "CF2701",
+      "price_date": "2026-12-01",
+      "price_oi": 567552.0
     },
     "cj": {
       "name": "红枣",
@@ -521,7 +619,10 @@
       "whitelist": true,
       "near_code": "CJ0",
       "far_code": "cj0",
-      "rows": 1838
+      "rows": 1839,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ap": {
       "name": "苹果",
@@ -530,10 +631,10 @@
       "mgn": 0.1,
       "active_code": "ap2705",
       "active_month": "05",
-      "active_oi": 87754,
-      "next_oi": 87754,
-      "rollover_status": "🔄 已换月（次月OI≥50%，仅预警）",
-      "rollover_progress": 50.4,
+      "active_oi": 91537,
+      "next_oi": 91537,
+      "rollover_status": "🔄 已换月（次月OI≥45%，仅预警）",
+      "rollover_progress": 53.8,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "single_contract",
@@ -541,7 +642,10 @@
       "whitelist": false,
       "near_code": "AP2701",
       "far_code": "ap2705",
-      "rows": 150
+      "rows": 150,
+      "price_code": "ap2705",
+      "price_date": "2026-12-01",
+      "price_oi": 91537.0
     },
     "rm": {
       "name": "菜粕",
@@ -550,10 +654,10 @@
       "mgn": 0.08,
       "active_code": "RM0",
       "active_month": "M0",
-      "active_oi": 397791,
-      "next_oi": 437984,
-      "rollover_status": "🔄 已换月（次月OI≥50%，仅预警）",
-      "rollover_progress": 52.4,
+      "active_oi": 393195,
+      "next_oi": 492402,
+      "rollover_status": "🔄 已换月（次月OI≥45%，仅预警）",
+      "rollover_progress": 55.6,
       "block_new_entry": false,
       "symbol_type": "逐月品种(连续合约,双因子月份差2月)",
       "data_source": "continuous_contract",
@@ -561,7 +665,10 @@
       "whitelist": false,
       "near_code": "RM2701",
       "far_code": "RM2703",
-      "rows": 3374
+      "rows": 3375,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "oi": {
       "name": "菜油",
@@ -570,10 +677,10 @@
       "mgn": 0.08,
       "active_code": "OI0",
       "active_month": "01",
-      "active_oi": 246694,
-      "next_oi": 99699,
-      "rollover_status": "🟢 稳定（28.8%）",
-      "rollover_progress": 28.8,
+      "active_oi": 257595,
+      "next_oi": 106110,
+      "rollover_status": "🟢 稳定（29.2%）",
+      "rollover_progress": 29.2,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -581,7 +688,10 @@
       "whitelist": false,
       "near_code": "OI2701",
       "far_code": "OI2705",
-      "rows": 4732
+      "rows": 4733,
+      "price_code": "OI2701",
+      "price_date": "2026-12-01",
+      "price_oi": 257595.0
     },
     "cu": {
       "name": "铜",
@@ -601,7 +711,10 @@
       "whitelist": true,
       "near_code": "CU0",
       "far_code": "CU9999",
-      "rows": 5328
+      "rows": 5329,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "al": {
       "name": "铝",
@@ -621,7 +734,10 @@
       "whitelist": true,
       "near_code": "AL0",
       "far_code": "AL9999",
-      "rows": 5328
+      "rows": 5329,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "zn": {
       "name": "锌",
@@ -641,7 +757,10 @@
       "whitelist": true,
       "near_code": "ZN0",
       "far_code": "ZN9999",
-      "rows": 4791
+      "rows": 4792,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ni": {
       "name": "镍",
@@ -661,7 +780,10 @@
       "whitelist": true,
       "near_code": "NI0",
       "far_code": "NI9999",
-      "rows": 2840
+      "rows": 2841,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "pb": {
       "name": "铅",
@@ -681,7 +803,10 @@
       "whitelist": true,
       "near_code": "PB0",
       "far_code": "PB9999",
-      "rows": 3811
+      "rows": 3812,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "sn": {
       "name": "锡",
@@ -701,7 +826,10 @@
       "whitelist": true,
       "near_code": "SN0",
       "far_code": "SN9999",
-      "rows": 2840
+      "rows": 2841,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "au": {
       "name": "黄金",
@@ -721,7 +849,10 @@
       "whitelist": true,
       "near_code": "AU0",
       "far_code": "AU9999",
-      "rows": 4601
+      "rows": 4602,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ag": {
       "name": "白银",
@@ -741,7 +872,10 @@
       "whitelist": true,
       "near_code": "AG0",
       "far_code": "AG9999",
-      "rows": 3542
+      "rows": 3543,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "sc": {
       "name": "原油",
@@ -761,7 +895,10 @@
       "whitelist": true,
       "near_code": "sc0",
       "far_code": "SC0",
-      "rows": 2106
+      "rows": 2107,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "sh": {
       "name": "烧碱",
@@ -781,7 +918,10 @@
       "whitelist": true,
       "near_code": "SH0",
       "far_code": "sh0",
-      "rows": 774
+      "rows": 775,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "lc": {
       "name": "碳酸锂",
@@ -801,7 +941,10 @@
       "whitelist": true,
       "near_code": "lc0",
       "far_code": "LC0",
-      "rows": 814
+      "rows": 815,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "tl": {
       "name": "30年国债",
@@ -821,7 +964,10 @@
       "whitelist": true,
       "near_code": "TL0",
       "far_code": "tl0",
-      "rows": 874
+      "rows": 875,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "if": {
       "name": "沪深300股指",
@@ -841,7 +987,10 @@
       "whitelist": true,
       "near_code": "IF0",
       "far_code": "IF9999",
-      "rows": 2394
+      "rows": 2395,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ic": {
       "name": "中证500股指",
@@ -861,7 +1010,10 @@
       "whitelist": true,
       "near_code": "IC0",
       "far_code": "IC9999",
-      "rows": 2394
+      "rows": 2395,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "sp": {
       "name": "纸浆",
@@ -870,10 +1022,10 @@
       "mgn": 0.09,
       "active_code": "SP0",
       "active_month": "01",
-      "active_oi": 173428,
-      "next_oi": 63369,
-      "rollover_status": "🟢 稳定（26.8%）",
-      "rollover_progress": 26.8,
+      "active_oi": 161157,
+      "next_oi": 64158,
+      "rollover_status": "🟢 稳定（28.5%）",
+      "rollover_progress": 28.5,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,固定1/5/9月)",
       "data_source": "continuous_contract(export-override)",
@@ -881,7 +1033,10 @@
       "whitelist": false,
       "near_code": "SP2701",
       "far_code": "SP2705",
-      "rows": 1941
+      "rows": 1942,
+      "price_code": "SP2701",
+      "price_date": "2026-12-01",
+      "price_oi": 161157.0
     },
     "ru": {
       "name": "天然橡胶",
@@ -890,10 +1045,10 @@
       "mgn": 0.1,
       "active_code": "RU0",
       "active_month": "05",
-      "active_oi": 109579,
-      "next_oi": 8597,
-      "rollover_status": "🟢 稳定（7.3%）",
-      "rollover_progress": 7.3,
+      "active_oi": 114136,
+      "next_oi": 8909,
+      "rollover_status": "🟢 稳定（7.2%）",
+      "rollover_progress": 7.2,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差4月)",
       "data_source": "continuous_contract(export-override)",
@@ -901,7 +1056,10 @@
       "whitelist": false,
       "near_code": "RU2705",
       "far_code": "ru2709",
-      "rows": 5326
+      "rows": 5327,
+      "price_code": "RU2705",
+      "price_date": "2026-12-01",
+      "price_oi": 114136.0
     },
     "br": {
       "name": "合成橡胶",
@@ -910,10 +1068,10 @@
       "mgn": 0.1,
       "active_code": "BR0",
       "active_month": "R0",
-      "active_oi": 49521,
-      "next_oi": 62140,
-      "rollover_status": "🔄 已换月（次月OI≥50%，仅预警）",
-      "rollover_progress": 55.7,
+      "active_oi": 49038,
+      "next_oi": 67833,
+      "rollover_status": "🔄 已换月（次月OI≥45%，仅预警）",
+      "rollover_progress": 58.0,
       "block_new_entry": false,
       "symbol_type": "白名单主连[合成橡胶(SHFE逐月换月，用主连)]",
       "data_source": "continuous_contract",
@@ -921,7 +1079,10 @@
       "whitelist": true,
       "near_code": "BR2701",
       "far_code": "BR2702",
-      "rows": 809
+      "rows": 810,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ps": {
       "name": "多晶硅",
@@ -941,7 +1102,10 @@
       "whitelist": true,
       "near_code": "ps0",
       "far_code": "PS0",
-      "rows": 466
+      "rows": 467,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "bu": {
       "name": "沥青",
@@ -961,7 +1125,10 @@
       "whitelist": true,
       "near_code": "BU0",
       "far_code": "bu0",
-      "rows": 3194
+      "rows": 3195,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "fu": {
       "name": "燃料油",
@@ -981,7 +1148,10 @@
       "whitelist": true,
       "near_code": "FU0",
       "far_code": "fu0",
-      "rows": 5303
+      "rows": 5304,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "ao": {
       "name": "氧化铝",
@@ -1001,7 +1171,10 @@
       "whitelist": true,
       "near_code": "AO0",
       "far_code": "ao0",
-      "rows": 836
+      "rows": 837,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     },
     "lh": {
       "name": "生猪",
@@ -1010,10 +1183,10 @@
       "mgn": 0.12,
       "active_code": "lh0",
       "active_month": "03",
-      "active_oi": 216662,
-      "next_oi": 73566,
-      "rollover_status": "🟢 稳定（25.3%）",
-      "rollover_progress": 25.3,
+      "active_oi": 235985,
+      "next_oi": 74848,
+      "rollover_status": "🟢 稳定（24.1%）",
+      "rollover_progress": 24.1,
       "block_new_entry": false,
       "symbol_type": "传统周期品种(单合约,双因子月份差2月)",
       "data_source": "continuous_contract(export-override)",
@@ -1021,7 +1194,10 @@
       "whitelist": false,
       "near_code": "LH2703",
       "far_code": "lh2705",
-      "rows": 1427
+      "rows": 1428,
+      "price_code": "LH2703",
+      "price_date": "2026-12-01",
+      "price_oi": 235985.0
     },
     "jd": {
       "name": "鸡蛋",
@@ -1041,7 +1217,10 @@
       "whitelist": true,
       "near_code": "jd0",
       "far_code": "JD0",
-      "rows": 3175
+      "rows": 3176,
+      "price_code": "",
+      "price_date": "",
+      "price_oi": null
     }
   }
 }
